@@ -1,6 +1,6 @@
-# zero-dep-todo
+# plain-todo-app
 
-A ToDo app built with only HTML, CSS, JavaScript and Node.js built-in modules. No npm packages.
+A ToDo app built with only HTML, CSS, JavaScript and Node.js built-in modules.
 
 ![screenshot](docs/screenshot.png)
 

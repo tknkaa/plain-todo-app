@@ -2,6 +2,8 @@
 
 A ToDo app built with only HTML, CSS, JavaScript and Node.js built-in modules. No npm packages.
 
+![screenshot](docs/screenshot.png)
+
 | Part | Uses |
 |---|---|
 | Frontend | HTML / CSS / JS, `fetch` |
